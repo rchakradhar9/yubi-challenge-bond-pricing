@@ -1,9 +1,12 @@
 # Problem 1 - High-Precision Bond Pricing Engine
 
 **Candidate Name:** Rayavaram Chakradhar
-**Institution \& Roll Identifier:** \[VIT-AP University | 23BCE7654]
-**GitHub Repository Link:** \[https://github.com/USERNAME/yubi-challenge-bond-pricing]
-**Target Commit Hash:** \[SHA]
+
+**Institution & Roll Identifier:** VIT-AP University | 23BCE7654
+
+**GitHub Repository Link:** https://github.com/rchakradhar9/yubi-challenge-bond-pricing
+
+**Target Commit Hash:** eb6bf2d
 
 ## 1\. Problem Definition
 
