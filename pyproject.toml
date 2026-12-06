@@ -1,0 +1,13 @@
+[project]
+name = "bondengine"
+version = "1.0.0"
+description = "Deterministic high-throughput bond pricing engine (stdlib only)"
+requires-python = "==3.12.*"
+dependencies = []          # intentionally empty: nothing to pin, nothing to break
+
+[build-system]
+requires = ["setuptools==75.1.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
